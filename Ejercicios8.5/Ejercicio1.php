@@ -10,9 +10,11 @@ function escribirTresNumeros($num1, $num2, $num3) {
 
     fclose($archivo);
 
+    echo $num1 . "<br>";
+    echo $num2 . "<br>";
+    echo $num3 . "<br>";
+
 }
-
 escribirTresNumeros(2, 80, 4);
-
 
 ?>
