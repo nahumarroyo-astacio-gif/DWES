@@ -1,10 +1,14 @@
 <?php
 
-const fs = require("fs");
+function escribirTresNumeros($num1, $num2, $num3) {
 
-function escribirTresNumeros (num1, num2, num3) {
-  
-    fs.writeFileSync("datosEjercicios.txt", num1 + "\n" + num2 + "\n" + num3);
+    $archivo = fopen("Ejercicio1.txt", "w");
+
+    fwrite($archivo, $num1 ."\n");
+    fwrite($archivo, $num2 ."\n");
+    fwrite($archivo, $num3 ."\n");
+
+    fclose($archivo);
 
 }
 
