@@ -117,7 +117,7 @@ if(isset($_POST["grabar"])){
     
     <?php
     if(isset($mensaje)){
-        echo "<p>" . htmlspecialschars($mensaje) . "</p>";
+        echo "<p>" . htmlspecialchars($mensaje) . "</p>";
     }
 
     ?>
