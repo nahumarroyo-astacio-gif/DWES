@@ -1,6 +1,0 @@
-Miguel;600
-Miguel;200
-Nahum;1500
-Rafa;3055
-gonzalo;1200
-
