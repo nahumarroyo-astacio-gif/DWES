@@ -1,0 +1,4 @@
+Coche: Seat Ibiza - 100 km
+Coche: BWM Serie 1 - 250 km
+Bicicleta: Montaña - 50 km
+Nuevo vehiculo añadido al archivo
